@@ -181,3 +181,11 @@ user_book_id: number;
   "status": string;
 }
 ```
+
+## /api/v1/try_auth
+### response
+```typescript
+{
+  "is_logged_in": bool
+}
+```
