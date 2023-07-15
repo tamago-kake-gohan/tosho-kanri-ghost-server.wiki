@@ -36,3 +36,13 @@
   "status": "error"|"success"
 }
 ```
+
+## /api/v1/logout
+
+### response
+```typescript
+{
+  "message": "<string>",
+  "status": "success"
+}
+```
