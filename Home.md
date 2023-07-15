@@ -220,3 +220,19 @@ accept=true -> 貸出
   "status": string
 }
 ```
+## /api/v1/process_return
+返却処理
+### body
+```typescript
+{
+  "UserBookId": number;
+}
+```
+
+### response
+```typescript
+{
+  "message": string
+  "status": string
+}
+```
