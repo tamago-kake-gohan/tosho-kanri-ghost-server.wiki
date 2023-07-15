@@ -1,12 +1,12 @@
 ## /health
-### response
+### typescript
 ```json
 {"message":"ok"}
 ```
 
 ## /api/v1/register
 ### body
-```json
+```typescript
 {
   "Email": "<email>",
   "Name": "<string>",
@@ -14,7 +14,7 @@
 }
 ```
 ### response
-```json
+```typescript
 {
   "message": "<string>",
   "status": "error"|"success"
@@ -23,14 +23,14 @@
 
 ## /api/v1/login
 ### body
-```json
+```typescript
 {
   "Email": "<email>",
   "Password": "<string>"
 }
 ```
 ### response
-```json
+```typescript
 {
   "message": "<string>",
   "status": "error"|"success"
