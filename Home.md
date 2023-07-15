@@ -149,3 +149,19 @@ user_book_id: number;
   }
 }
 ```
+
+## /api/v1/update_user_book_state
+### body
+```typescript
+{
+  "UserBookId": number;
+  "State": "available"|"unavailable";
+}
+```
+### response
+```typescript
+{
+  "message": string;
+  "status": "success"|"error";
+}
+```
