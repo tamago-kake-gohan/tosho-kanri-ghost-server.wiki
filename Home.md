@@ -92,9 +92,8 @@
   "data": {
     id: number;
     title: string;
-    isbn: string;
-    author: string;
     state: "available"|"lending"|"unavailable";
+    rating: number;//※float64
   }[]
 }
 ```
@@ -126,11 +125,8 @@ team_id: number
   "data": {
     "id": string;
     "title": string;
-    "isbn": string;
-    "author": string;
     "state": "available"|"lending"|"unavailable";
-    "owner": number;
-    "ownerName": string;
+    "owner_name": string;
   }
 }
 ```
