@@ -236,3 +236,17 @@ accept=true -> 貸出
   "status": string
 }
 ```
+
+## /api/v1/get_requests
+### response
+```typescript
+{
+  "message": string
+  "status": string
+  "data": {
+    "id": number;
+    "title": string;
+    "borrower_name": string;
+  }[]
+}
+```
