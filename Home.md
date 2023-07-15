@@ -189,3 +189,20 @@ user_book_id: number;
   "is_logged_in": bool
 }
 ```
+
+## /api/v1/process_request
+### body
+```typescript
+{
+  "UserBookId": number;
+  "Accept": bool;
+}
+```
+
+### response
+```typescript
+{
+  "message": string
+  "status": string
+}
+```
