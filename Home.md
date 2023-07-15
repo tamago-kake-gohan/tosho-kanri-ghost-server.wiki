@@ -82,3 +82,34 @@
   "team_id": number;
 }
 ```
+
+## /api/v1/get_books
+### response
+```typescript
+{
+  "message": string;
+  "status": "success"|"error";
+  "data": {
+    id: number;
+    title: string;
+    isbn: string;
+    author: string;
+    state: "available"|"lending"|"unavailable";
+  }[]
+}
+```
+
+## /api/v1/add_book
+### body
+```typescript
+{
+  "ISBN": string;
+}
+```
+### response
+```typescript
+{
+  "message": string;
+  "status": "success"|"error";
+}
+```
