@@ -46,3 +46,17 @@
   "status": "success"
 }
 ```
+
+## /api/v1/get_teams
+### response
+```typescript
+{
+  "message": "",
+  "status": "success",
+  "teams":{
+    id: number;
+    name: string;
+    owner: number;
+  }[]
+}
+```
