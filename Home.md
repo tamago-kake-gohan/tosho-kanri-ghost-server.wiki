@@ -5,6 +5,7 @@
 ```
 
 ## /api/v1/register
+登録
 ### body
 ```typescript
 {
@@ -22,6 +23,7 @@
 ```
 
 ## /api/v1/login
+ログイン
 ### body
 ```typescript
 {
@@ -38,7 +40,7 @@
 ```
 
 ## /api/v1/logout
-
+ログアウト
 ### response
 ```typescript
 {
@@ -48,6 +50,7 @@
 ```
 
 ## /api/v1/get_teams
+所属チーム一覧
 ### response
 ```typescript
 {
@@ -62,6 +65,7 @@
 ```
 
 ## /api/v1/create_teams
+チーム作成
 ### body
 ```typescript
 {
@@ -84,6 +88,7 @@
 ```
 
 ## /api/v1/get_books
+自分の本一覧
 ### response
 ```typescript
 {
@@ -99,6 +104,7 @@
 ```
 
 ## /api/v1/add_book
+本追加
 ### body
 ```typescript
 {
@@ -114,6 +120,7 @@
 ```
 
 ## /api/v1/get_team_books
+チーム内の本一覧取得
 ### param
 team_id: number
 
@@ -132,6 +139,7 @@ team_id: number
 ```
 
 ## /api/v1/get_book_detail
+本の詳細取得
 ### param
 user_book_id: number;
 
@@ -151,6 +159,7 @@ user_book_id: number;
 ```
 
 ## /api/v1/update_user_book_state
+本の貸出可否の更新
 ### body
 ```typescript
 {
@@ -167,6 +176,7 @@ user_book_id: number;
 ```
 
 ## /api/v1/request_rental
+貸出リクエスト作成
 ### body
 ```typescript
 {
@@ -183,6 +193,7 @@ user_book_id: number;
 ```
 
 ## /api/v1/try_auth
+認証されているかの確認
 ### response
 ```typescript
 {
@@ -191,6 +202,9 @@ user_book_id: number;
 ```
 
 ## /api/v1/process_request
+貸出処理・貸出拒否
+accept=false -> 拒否
+accept=true -> 貸出
 ### body
 ```typescript
 {
