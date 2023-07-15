@@ -60,3 +60,25 @@
   }[]
 }
 ```
+
+## /api/v1/create_teams
+### body
+```typescript
+{
+  "Name": string;
+  "Emails": string[];
+}
+```
+### response
+```typescript
+{//MissingUserErrorResponse
+  "message": string;
+  "status": "error";
+  "data": string[];//存在しないメールアドレスの配列
+} | 
+{//CreateTeamsResponse
+  "message": string;
+  "status": "success";
+  "team_id": number;
+}
+```
