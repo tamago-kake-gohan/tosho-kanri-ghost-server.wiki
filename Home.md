@@ -165,3 +165,19 @@ user_book_id: number;
   "status": "success"|"error";
 }
 ```
+
+## /api/v1/request_rental
+### body
+```typescript
+{
+  "UserBookId": number;
+  "TeamId": number;
+}
+```
+### response
+```typescript
+{
+  "message": string;
+  "status": string;
+}
+```
