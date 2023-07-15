@@ -130,3 +130,22 @@ team_id: number
   }
 }
 ```
+
+## /api/v1/get_book_detail
+### param
+user_book_id: number;
+
+### response
+```typescript
+{
+  "message": string;
+  "status": "success"|"error";
+  "data": {
+    "owner_name": string;
+    "borrower_name": string;
+    "title": string;
+    "state": "available"|"lending"|"unavailable";
+    "rating": numnber;//※float64
+  }
+}
+```
