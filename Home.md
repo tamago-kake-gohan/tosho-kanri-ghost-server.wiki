@@ -113,3 +113,24 @@
   "status": "success"|"error";
 }
 ```
+
+## /api/v1/get_team_books
+### param
+team_id: number
+
+### response
+```typescript
+{
+  "message": string;
+  "status": "success"|"error";
+  "data": {
+    "id": string;
+    "title": string;
+    "isbn": string;
+    "author": string;
+    "state": "available"|"lending"|"unavailable";
+    "owner": number;
+    "ownerName": string;
+  }
+}
+```
