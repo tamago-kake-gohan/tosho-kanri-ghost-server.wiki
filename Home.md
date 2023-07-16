@@ -251,3 +251,20 @@ accept=true -> 貸出
   }[]
 }
 ```
+
+## /api/v1/set_rate
+### body
+```typescript
+{
+  "BookId": number;
+  "Rate": number;
+  "Comment": string;
+}
+```
+### response
+```typescript
+{
+  "message": string
+  "status": string
+}
+```
