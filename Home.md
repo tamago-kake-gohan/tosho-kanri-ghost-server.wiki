@@ -130,11 +130,11 @@ team_id: number
   "message": string;
   "status": "success"|"error";
   "data": {
-    "id": string;
+    "id": number;
     "title": string;
     "state": "available"|"lending"|"unavailable";
     "owner_name": string;
-  }
+  }[]
 }
 ```
 
