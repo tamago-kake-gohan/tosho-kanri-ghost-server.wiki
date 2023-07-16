@@ -153,6 +153,7 @@ user_book_id: number;
     "borrower_name": string;
     "title": string;
     "state": "available"|"lending"|"unavailable";
+    "isbn": string;
     "rating": numnber;//※float64
   }
 }
