@@ -164,7 +164,7 @@ user_book_id: number;
 ### body
 ```typescript
 {
-  "UserBookId": number;
+  "user_book_id": number;
   "State": "available"|"unavailable";
 }
 ```
@@ -181,8 +181,8 @@ user_book_id: number;
 ### body
 ```typescript
 {
-  "UserBookId": number;
-  "TeamId": number;
+  "user_book_id": number;
+  "team_id": number;
 }
 ```
 ### response
@@ -209,7 +209,7 @@ accept=true -> 貸出
 ### body
 ```typescript
 {
-  "UserBookId": number;
+  "user_book_id": number;
   "Accept": bool;
 }
 ```
@@ -226,7 +226,7 @@ accept=true -> 貸出
 ### body
 ```typescript
 {
-  "UserBookId": number;
+  "user_book_id": number;
 }
 ```
 
@@ -256,7 +256,7 @@ accept=true -> 貸出
 ### body
 ```typescript
 {
-  "BookId": number;
+  "book_id": number;
   "Rate": number;
   "Comment": string;
 }
