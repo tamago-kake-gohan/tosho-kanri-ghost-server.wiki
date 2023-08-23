@@ -248,6 +248,7 @@ accept=true -> 貸出
     "id": number;
     "title": string;
     "borrower_name": string;
+    "status": string;
   }[]
 }
 ```
