@@ -269,3 +269,18 @@ accept=true -> 貸出
   "status": string
 }
 ```
+
+## /api/v1/send_demand_letter
+### body
+```typescript
+{
+  "lendId": number;
+}
+```
+### response
+```typescript
+{
+  "message": string
+  "status": string
+}
+```
