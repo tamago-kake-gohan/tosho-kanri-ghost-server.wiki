@@ -270,7 +270,7 @@ accept=true -> 貸出
 }
 ```
 
-## /api/v1/send_demand_letter
+## /api/v1/send_demand_letter[廃止]
 ### body
 ```typescript
 {
